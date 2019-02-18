@@ -1,2 +1,1 @@
-Welcome to the Contact-Program-Project wiki!  
-:-)
+세종대학교 고급 C프로그래밍 및 실습 프로젝트: 연락처 프로그램 코드 입니다. :-)
