@@ -1,1 +1,2 @@
-Welcome to the Contact-Program-Project wiki!
+Welcome to the Contact-Program-Project wiki!  
+:-)
